@@ -1,0 +1,6 @@
+cd C:\Users\Oleg\Desktop\Diplo
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+ollama pull phi3:mini
+python main.py
